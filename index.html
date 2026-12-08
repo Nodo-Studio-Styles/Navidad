@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta Navideña 🎄</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="navidad.css">
+</head>
+<body>
+  <!-- FUEGOS ARTIFICIALES AL DAR CLICK EN "VER MI CARTA" -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <!-- NIEVE CAYENDO -->
+  <div class="snowfall" aria-hidden="true"></div>
+
+  <main class="stationery-card">
+    <!-- Vista Inicial -->
+    <section id="welcomeView" class="welcome-view">
+      <div class="wax-seal" aria-hidden="true">🎄</div>
+      <h1>🎅 Una detalle para ti 🎄</h1>
+      <p class="subtitle">En esta Navidad quise darte un detalle especial.<br>
+        Escribe tu nombre para reclamar tu sorpresa 🎁</p>
+      
+      <!-- Formulario para ingresar el nombre -->
+      <form id="nameForm" class="input-group" novalidate>
+        <input 
+          type="text" 
+          id="userNameInput" 
+          placeholder="Escribe tu nombre aquí..." 
+          autocomplete="off" 
+          maxlength="40"
+          required
+        >
+
+        <!-- SELECTOR DE GÉNERO -->
+        <div class="gender-group">
+          <label class="gender-option">
+            <input type="radio" name="genero" value="femenino" checked>
+            <span>👩 Femenino</span>
+          </label>
+          <label class="gender-option">
+            <input type="radio" name="genero" value="masculino">
+            <span>👨 Masculino</span>
+          </label>
+        </div>
+
+        <div id="errorMsg" class="error-msg" role="alert"></div>
+        <button type="submit" id="crearBtn" class="btn-primary">🎄 Ver mi sorpresa 🎅</button>
+      </form>
+    </section>
+
+    <!-- Vista de la Carta -->
+    <section id="letterView" class="letter-view" aria-live="polite">
+      <!-- FIGURAS NAVIDEÑAS EN LOS COSTADOS -->
+      <div class="christmas-sides" id="christmasSides" aria-hidden="true">
+        <div class="side left-side">
+          <span>🎅</span>
+          <span>🎄</span>
+          <span>🎁</span>
+        </div>
+        <div class="side right-side">
+          <span>🎁</span>
+          <span>🎄</span>
+          <span>🎅</span>
+        </div>
+      </div>
+
+      <div class="letter-header">
+        <span id="letterHeaderLabel">Para mi gran amiga</span>
+        <span id="currentDate"></span>
+      </div>
+      <div id="letterContent" class="letter-body"></div>
+      <div id="actionsBar" class="actions-bar">
+        <button type="button" id="downloadBtn" class="btn-primary">🎁 Descargar carta 🎄</button>
+        <button type="button" id="resetBtn" class="btn-secondary">Escribir con otro nombre</button>
+      </div>
+    </section>
+  </main>
+  <script src="navidad.js"></script>
+</body>
+</html>
