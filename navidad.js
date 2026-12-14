@@ -169,9 +169,9 @@ function buildLetterBlocks(name, genero) {
 
   return [
     { type: 'salutation', text: saludo },
-    { type: 'paragraph', text: `Hoy quise detenerme un momento en medio de la rutina para escribirte estas líneas, porque hay personas que llegan a nuestra vida y la transforman sin hacer ruido, y tú eres una de ellas.` },
-    { type: 'paragraph', text: `Gracias, ${name}, por las risas compartidas cuando todo va bien, pero sobre todo por tu presencia sincera y tu apoyo incondicional en los días en que el camino se vuelve cuesta arriba. La verdadera amistad no se mide por el tiempo que pasa, sino por la lealtad y la calidez que permanece intacta cada vez que volvemos a encontrarnos.` },
-    { type: 'paragraph', text: `Valoro enormemente cada conversación, cada consejo honesto y la tranquilidad de saber que cuento contigo. Espero que la vida nos siga regalando muchos momentos más para celebrar, aprender y seguir construyendo recuerdos inolvidables.` },
+    { type: 'paragraph', text: `Hoy, en esta navidad quiero agradecerte por todo el tiempo juntos, no ha sido perfecto todo han avido dias dificiles pero siempre hemos estado juntos para afrontar esos dias dificiles, me has dado apoyo, consejos y he sabido que me haz dado una amistad como ningun otra.` },
+    { type: 'paragraph', text: `Gracias, ${name}, por todas las risas que me sacas en mis peores dias y por estar cuando mas lo nesecito, por que eso vale mas que detalles carros,esta navidad espero te la pases bien y que tus sueños y metas se cumplan.` },
+    { type: 'paragraph', text: `No falta decir que te deseo suerte en todo lo que te propongas y estoy seguro que lo vas conseguir porque yo confio en ti, ${name},.` },
     { type: 'signature', text: firma }
   ];
 }
