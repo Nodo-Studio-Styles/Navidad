@@ -165,7 +165,7 @@ function getFormattedDate() {
 function buildLetterBlocks(name, genero) {
   const esFemenino = genero === 'femenino';
   const saludo = esFemenino ? `Querida ${name}:` : `Querido ${name}:`;
-  const firma = esFemenino ? `Con todo mi cariño y gratitud,\nTu amigo de Antonio` : `Con todo mi cariño y gratitud,\nTu amigo Antonio`;
+  const firma = esFemenino ? `Con todo mi cariño y gratitud,\nTu amigo Antonio` : `Con todo mi cariño y gratitud,\nTu amigo Antonio`;
 
   return [
     { type: 'salutation', text: saludo },
